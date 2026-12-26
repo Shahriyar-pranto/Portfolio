@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import linkedInFeatureImage from '@/assets/LinkedIn Feature Image.png';
+import linkedinFeatureImage from '@/assets/LinkedIn Feature Image.png';
 import { ThemeProvider } from '@/components/ThemeContext';
 import { Toaster } from '@/components/ui/sonner';
 import '../styles/globals.css';
@@ -16,10 +16,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: linkedInFeatureImage.src,
-        width: linkedInFeatureImage.width,
-        height: linkedInFeatureImage.height,
-        alt: 'Ahmed Shahriyar Parvez Pranto | UI/UX & Product Designer',
+        url: linkedinFeatureImage.src,
+        width: linkedinFeatureImage.width,
+        height: linkedinFeatureImage.height,
+        alt: 'Ahmed Shahriyar Parvez Pranto - UI/UX & Product Designer',
       },
     ],
   },
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Ahmed Shahriyar Parvez Pranto | UI/UX & Product Designer',
     description: 'Product-focused UI/UX Designer creating user-centered web, mobile, eCommerce, and enterprise experiences.',
-    images: [linkedInFeatureImage.src],
+    images: [linkedinFeatureImage.src],
   },
 };
 
