@@ -8,7 +8,7 @@ import { LayoutGrid, Users, Briefcase, MapPin } from 'lucide-react';
 const stats = [
   { icon: Briefcase, value: '4+', label: 'Years of Experience' },
   { icon: Users, value: 'Web & Mobile', label: 'Product Design' },
-  { icon: LayoutGrid, value: '11', label: 'Selected Projects' },
+  { icon: LayoutGrid, value: '11', label: 'Live Projects' },
   { icon: MapPin, value: 'Dhaka', label: 'Bangladesh' },
 ];
 
