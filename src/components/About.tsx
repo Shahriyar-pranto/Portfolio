@@ -3,12 +3,12 @@
 import { motion } from 'motion/react';
 import { useInView } from 'motion/react';
 import { useRef } from 'react';
-import { Award, Users, Briefcase, MapPin } from 'lucide-react';
+import { LayoutGrid, Users, Briefcase, MapPin } from 'lucide-react';
 
 const stats = [
   { icon: Briefcase, value: '4+', label: 'Years of Experience' },
   { icon: Users, value: 'Web & Mobile', label: 'Product Design' },
-  { icon: Award, value: '5', label: 'Certifications' },
+  { icon: LayoutGrid, value: '11', label: 'Selected Projects' },
   { icon: MapPin, value: 'Dhaka', label: 'Bangladesh' },
 ];
 
