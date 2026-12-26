@@ -4,6 +4,7 @@ import applygoalImage from '../assets/og-image-applygoal.jpg';
 import applygoalCrmImage from '../assets/ApplyGoal-CRM-Panel.jpg';
 import jrSakifImage from '../assets/Jubaier-Rayan-Portfolio.jpg';
 import bdjobsRecruiterImage from '../assets/bdjobs-recruiter.png';
+import recellImage from '../assets/ReCell UX Case Study.png';
 
 export type ProjectIconName = 'briefcase' | 'building' | 'globe' | 'monitor' | 'smartphone' | 'users';
 
@@ -24,7 +25,7 @@ export const projects: PortfolioProject[] = [
   { title: 'NextHR - HRM (ongoing)', category: 'Human Resource Management System', description: 'Ongoing design of NextHR, an internal human resource management system for Apple Gadgets.', tags: ['HRM', 'Enterprise', 'Workflow Design', 'Ongoing'], icon: 'briefcase', color: 'from-cyan-500 to-blue-600' },
   { title: 'AG Mart Web & App', category: 'eCommerce', description: 'Website and mobile app product experience design, with usability improvements across web and mobile shopping journeys.', tags: ['eCommerce', 'Web', 'Mobile App', 'Product Design'], icon: 'smartphone', color: 'from-purple-500 to-blue-500', link: 'https://agmart.com.bd' },
   { title: 'AG Computers Web', category: 'eCommerce', description: 'An eCommerce website for AG Computers, showcasing Apple products and services to customers.', tags: ['Web Design', 'eCommerce'], icon: 'globe', color: 'from-cyan-500 to-blue-600', link: 'https://agcomputers.com.bd/' },
-  { title: 'Recell UX Case Study', category: 'Independent UX Case Study', description: 'An independent UX case study exploring a product problem, user needs, and a proposed user-centered solution.', tags: ['UX Research', 'Case Study', 'Product Design'], icon: 'smartphone', color: 'from-emerald-500 to-teal-600' },
+  { title: 'Recell UX Case Study', category: 'Independent UX Case Study', description: 'An independent UX case study exploring a product problem, user needs, and a proposed user-centered solution.', tags: ['UX Research', 'Case Study', 'Product Design'], icon: 'smartphone', color: 'from-emerald-500 to-teal-600', image: recellImage },
   { title: 'Bdjobs Employer Web & App', category: 'Recruitment Platform', description: 'Employer-facing web and mobile recruitment experience for Bdjobs.', tags: ['Recruitment', 'Web', 'Mobile App'], icon: 'building', color: 'from-sky-500 to-blue-700', image: bdjobsRecruiterImage, link: 'https://recruiter.bdjobs.com/' },
   { title: 'Bdjobs Web & App', category: 'Job Platform', description: 'Web and mobile experiences for job seekers using the Bdjobs platform.', tags: ['Job Portal', 'Web', 'Mobile App'], icon: 'users', color: 'from-orange-500 to-rose-500', link: 'https://bdjobs.com/h/' },
   { title: 'Apple Gadgets Web & App', category: 'eCommerce', description: 'UX/UI improvements for the eCommerce website and mobile app, focused on navigation, shopping journeys, and purchase interactions.', tags: ['eCommerce', 'Web', 'Mobile App', 'UX Optimization'], icon: 'smartphone', color: 'from-orange-500 to-rose-500', link: 'https://www.applegadgetsbd.com/' },
